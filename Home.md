@@ -1,1 +1,1 @@
-Welcome to the SCTA wiki!
+[SCTA Wikia](https://github.com/Dragun123/SCTAWika)
