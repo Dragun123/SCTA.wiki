@@ -7,7 +7,7 @@
         </tr>
         <tr>
             <th colspan="2">
-                <img src="images/mods/sctatest.png" width="256px" />
+                <img src="images/mods/sctahttps://github.com/Dragun123/SCTA/blob/master/SCTAFINFINAL.png" width="256px" />
             </th>
         </tr>
     </thead>
