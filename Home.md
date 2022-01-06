@@ -1,7 +1,7 @@
 <brewwikihome>
 <table align="center">
 <tr>
-<th align="center"><a href="SCTATest"><img src="images/mods/sctatest.png" title="SCTATest" /></a></th></tr>
+<th align="center"><a href="SCTATest"><img src="icons/mods/sctatest.png" title="SCTATest" /></a></th></tr>
 <tr>
 <th align="center"><a href="SCTATest">SCTATest</a></th></tr>
 </table>
