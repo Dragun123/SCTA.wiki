@@ -7,7 +7,7 @@ local Language = 'US'-- These are not ISO_639-1. As an Englishman I am offended.
 --[[ Inputs -- NOTE: Mod input files must be valid lua                      ]]--
 --[[ ---------------------------------------------------------------------- ]]--
 
-OutputDirectory = "C:/Users/poyos/mods/SCTA-master/wiki/"
+OutputDirectory = "C:/Users/poyos/mods/SCTA-master/SCTA.wiki/wiki/"
 
 local WikiGeneratorDirectory = "C:/Users/poyos/OneDrive/Documents/Desktop/ModProject/BrewWikiGen/"
 
